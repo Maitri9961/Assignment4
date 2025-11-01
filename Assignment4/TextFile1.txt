@@ -1,0 +1,43 @@
+﻿Answer 1:
+Generics address the problem of code duplication and type safety.
+They allow you to write classes, methods, and structures that work with any data type without sacrificing performance or safety.
+Generics help avoid runtime casting errors by enforcing compile-time type checking.
+
+Answer 2:
+You can create a list of strings using the generic List class as follows:
+List<string> names = new List<string>();
+
+Answer 3:
+The Dictionary class has two generic type parameters: one for the key and one for the value.
+Example: Dictionary<int, string> dict = new Dictionary<int, string>();
+
+Answer 4:
+False.
+When a generic class has multiple type parameters, they do not have to match. Each can be a different type.
+
+Answer 5:
+The method used to add items to a List object is Add().
+Example: names.Add("John");
+
+Answer 6:
+Two methods that remove items from a List are Remove() and RemoveAt().
+Example:
+names.Remove("John");
+names.RemoveAt(0);
+
+Answer 7:
+You indicate that a class has a generic type parameter by placing the type parameter in angle brackets after the class name.
+Example:
+class SampleClass<T> { }
+
+Answer 8:
+False.
+Generic classes can have more than one generic type parameter.
+
+Answer 9:
+True.
+Generic type constraints limit what types can be used for the generic type parameter.
+
+Answer 10:
+True.
+Constraints let you access members of the constrained type because the compiler knows the methods and properties available on that type.
